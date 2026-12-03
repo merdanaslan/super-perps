@@ -5,8 +5,11 @@ records the versions used. The generated [production inventory](dependency-licen
 and [full available license/notice texts](../public/dependency-notices.txt) cover
 the installed runtime tree, including optional wallet providers. Run
 `npm run licenses` after `npm ci` when changing dependencies; CI checks for drift.
-Metadata without a license text is explicitly visible in that inventory. These
-files do not replace review of custom terms for a particular use.
+Metadata without a license text is explicitly visible in that inventory. The
+upstream `@phosphor-icons/webcomponents` license contains merge-marker lines around two
+identical copies of its final word; the generated notices preserve that upstream
+text. These are not unresolved source conflicts in this repository. These files
+do not replace review of custom terms for a particular use.
 
 Current direct runtime dependencies:
 
@@ -16,7 +19,7 @@ Current direct runtime dependencies:
 | `@solana/kit` 8.5.0                                            | MIT              | Solana types, addresses and codecs                                |
 | `@solana-program/compute-budget` 0.20.0                        | Apache-2.0       | Simulated compute-unit and priority-fee instructions              |
 | `@solana-program/memo` 0.16.0, `system` 0.16.0, `token` 0.18.0 | Apache-2.0       | Required peers for Privy's Solana browser modules                 |
-| `@privy-io/react-auth` 3.51.0                                  | Apache-2.0       | Optional wallet onboarding SDK; hosted service terms are separate |
+| `@privy-io/react-auth` 3.52.2                                  | Apache-2.0       | Optional wallet onboarding SDK; hosted service terms are separate |
 | `decimal.js` 10.6.0                                            | MIT              | Exact decimal validation and slippage arithmetic                  |
 | `react`, `react-dom` 19.3.1                                    | MIT              | Browser application                                               |
 | `lightweight-charts` 5.2.1                                     | Apache-2.0       | Candlesticks; Phoenix supplies the OHLC data                      |
@@ -25,7 +28,7 @@ Current direct runtime dependencies:
 | `motion` 14.7.1                                                | MIT              | Reduced-motion-aware hero entrance and tab selection indicators   |
 | `qrcode.react` 4.2.0                                           | ISC              | QR handoff on hosted HTTPS origins                                |
 | `jose` 6.2.15                                                  | MIT              | Server-only Privy JWT verification against public JWKS            |
-| `ws` 8.22.1                                                    | MIT              | Server-only authenticated WebSocket relay                         |
+| `ws` 8.23.1                                                    | MIT              | Server-only authenticated WebSocket relay                         |
 
 Magic UI’s MIT-licensed Blur Fade is adapted in `src/app/components/BlurFade.tsx`;
 its full notice is retained in `public/third-party-notices.txt`. Original super perps
@@ -46,7 +49,7 @@ retain necessary distribution notices before a public release. This early-phase
 inventory is not a completed release compliance audit.
 
 The installed provider tree contains **custom-licensed transitive dependencies**:
-Reown/WalletConnect community licenses and the MetaMask SDK license. Do not describe
+Reown/WalletConnect community licenses. Do not describe
 all installed dependencies as MIT/Apache or assume the project's MIT license
 relicenses them. See [release findings](release-findings.md) for the inspected
 files and the remaining provider-enabled distribution review. `@privy-io/api-base`

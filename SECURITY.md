@@ -2,7 +2,7 @@
 
 This is experimental, unaudited software that can sign real Solana mainnet
 transactions. The MIT license is not a security assurance. Review the current
-[release findings](docs/release-findings.md) before running a funded deployment.
+[release findings](docs/release-findings.md) before any funded use, including on localhost.
 
 ## Reporting a vulnerability
 

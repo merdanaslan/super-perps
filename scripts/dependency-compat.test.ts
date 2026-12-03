@@ -9,9 +9,6 @@ const require = createRequire(import.meta.url);
 const lock = JSON.parse(readFileSync('package-lock.json', 'utf8')) as {
   packages: Record<string, { dependencies?: Record<string, string> }>;
 };
-const uuidConsumers = Object.entries(lock.packages)
-  .filter(([, pkg]) => pkg.dependencies?.uuid)
-  .map(([path]) => createRequire(resolve(path, 'package.json'))('uuid'));
 const filelistConsumers = Object.entries(lock.packages)
   .filter(([, pkg]) => pkg.dependencies?.filelist)
   .map(([path]) => createRequire(resolve(path, 'package.json'))('filelist'));
@@ -43,28 +40,6 @@ afterEach(() => {
 // These exercise the consuming packages, not just a top-level overridden copy.
 // Keep them while the temporary overrides in package.json are necessary.
 describe('dependency override compatibility', () => {
-  it('keeps UUID v4 generation and validation used by the wallet SDKs', () => {
-    expect(uuidConsumers.length).toBeGreaterThan(0);
-    for (const uuid of uuidConsumers) {
-      const id = uuid.v4();
-      expect(uuid.validate(id)).toBe(true);
-      expect(uuid.version(id)).toBe(4);
-      expect(uuid.v4()).not.toBe(id);
-      expect(uuid.validate('not-a-uuid')).toBe(false);
-    }
-  });
-
-  it('rejects partial UUID writes instead of silently truncating their output', () => {
-    expect(uuidConsumers.length).toBeGreaterThan(0);
-    for (const uuid of uuidConsumers) {
-      for (const version of [uuid.v3, uuid.v5]) {
-        const buffer = new Uint8Array(8).fill(0xaa);
-        expect(() => version('example', uuid.v5.DNS, buffer, 4)).toThrow(RangeError);
-        expect(buffer).toEqual(new Uint8Array(8).fill(0xaa));
-      }
-    }
-  });
-
   it('keeps the real Workbox manifest limited to configured public static files', async () => {
     const workbox = require('workbox-build');
     const result = await workbox.getManifest({
