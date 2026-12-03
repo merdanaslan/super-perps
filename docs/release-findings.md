@@ -1,6 +1,27 @@
-# Open release findings — updated 3 November 2026
+# Open release findings — updated 3 December 2026
 
-## Current release candidate
+## Repository-only checkpoint — 3 December 2026
+
+The project is now distributed for local development and forks, with no maintained
+hosted demo. Removing the hosting plan does not resolve dependency advisories.
+After removing `@vercel/analytics`, a fresh `npm audit --json` reports **41 affected
+package entries: 38 high and 3 moderate, with no low or critical entries**.
+These are affected dependency-tree entries, not 41 independent vulnerabilities.
+
+The current report names seven advisory families: `decode-uri-component`, `glob`,
+`hono`, `minimatch`, `terser`, `ws` and `zod`. In particular, the November assessment
+below is no longer a complete exposure review: `ws` is a direct dependency of the
+local/optional hosted relay, and it now has a reported denial-of-service advisory.
+The audit suggests fixes, including an updated Privy SDK, but those upgrades have
+not been applied or compatibility-tested in this distribution change.
+
+The audit gate remains enabled and failing. A separate dependency update and
+exposure review is the next security-maintenance task before recommending funded
+use or public hosting of a fork. The dated analysis below remains useful history;
+its claims about the latest available versions or absence of fixes are specific
+to November and should not be read as current registry results.
+
+## Historical assessment — 3 November 2026
 
 Rechecked on **3 November** with a fresh install and inspection of the browser
 build and server imports. The audit still reports **28 affected entries (24 high,
@@ -30,9 +51,9 @@ allowlisted.
 
 The [2 November security review](security-review-2026-11-02.md) records three
 resolved application issues, clean-install checks, source/bundle credential
-scans and the remaining hosting gates. No GitHub publication or Vercel
-deployment has been performed. Successful phone testing does not clear these
-dependency findings.
+scans and the hosting gates at that time. The later GitHub publication and hosted
+preview checks are recorded in [release readiness](release-checklist.md).
+Successful phone testing does not clear these dependency findings.
 
 ## Verified dependency overrides
 

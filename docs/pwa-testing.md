@@ -1,26 +1,33 @@
 # PWA and phone testing
 
-Use the current hosted preview or the local HTTPS instructions below. The first
-phone tests used a temporary Cloudflare tunnel; current hosted previews use Vercel.
+The project is distributed for localhost and forks. There is no maintained hosted
+preview to install; earlier Vercel links and share links are historical test artifacts.
 
-## Testing the latest hosted preview
+## Start on your computer
 
-A Vercel deployment URL with a random identifier points to that particular build.
-A Home Screen app installed from it stays on that hostname: opening a different
-preview URL in Safari does not update the existing installation. For repeated
-phone testing, install from the stable branch preview URL, which follows the latest
-successful deployment of that branch. See [Vercel's generated URLs](https://vercel.com/docs/deployments/generated-urls).
+Follow the [quick start](../README.md#quick-start), run `npm run dev`, and open
+`http://127.0.0.1:5173/?preview=mobile`. This shows the full phone interface in a
+desktop browser without deploying it. Public market data still needs internet access.
 
-Open the current preview link in Safari first and verify the change. If the
-installation uses an older deployment URL, add the current preview to the Home
-Screen. You do not need to delete the old installation just to test the new URL.
-Keep an old installation with an unresolved transaction until its receipt is
-reconciled: pending receipts are stored per origin and do not follow a new hostname.
+For the optimized build and service worker, run `npm run build` followed by
+`npm run preview`. Open `http://127.0.0.1:4173` with your browser's device toolbar
+set to a phone width; `preview=mobile` is only available in development.
+
+## Optional physical-phone testing
+
+`localhost` on your phone refers to the phone, not your computer. To test the
+installed PWA against the local server, use the [temporary HTTPS tunnel](#start-the-temporary-https-url)
+instructions below. A tunnel exposes that server through a temporary internet URL;
+it is optional and is not required for desktop local development.
+
+Open your tunnel URL in Safari first, then add it to the Home Screen. An old
+installation stays on its original hostname; it cannot switch to a new tunnel or
+localhost automatically. Pending transaction receipts are stored per origin and
+do not follow a new hostname. Do not clear an old installation's storage to bypass
+an unresolved transaction.
 
 On the same hostname, close every app window and browser tab, then reopen to let
 a waiting service-worker update activate. Reinstallation is not normally needed.
-Protected previews may also require a refreshed Vercel share link when access
-expires; that is separate from updating the app.
 
 ## What the build includes
 
