@@ -12,7 +12,7 @@ export type MarketCategory = (typeof marketCategories)[number];
 // Phoenix metadata does not yet supply a complete asset-class field. Explicit
 // overrides cover its non-crypto underlyings; unknown listings remain in All.
 const stocks = new Set(
-  'NVDA AAPL TSLA GOOGL MU AMD INTC CRWV MSFT META AMZN COIN CRCL HOOD MSTR SKHY TSM ASML QCOM ARM CBRS AMAT NBIS PLTR BABA AVGO CRWD MRVL IREN NET NFLX MRNA LLY DELL ORCL OPEN IBM KLAC SNDK TXN SPCX'.split(
+  'NVDA AAPL TSLA GOOGL MU AMD INTC CRWV MSFT META AMZN COIN CRCL HOOD MSTR SKHY TSM ASML QCOM ARM CBRS AMAT NBIS PLTR BABA AVGO CRWD MRVL IREN NET NFLX MRNA LLY DELL ORCL OPEN IBM KLAC SNDK TXN SPCX ANT SHAZ CRDO CRM SNOW'.split(
     ' ',
   ),
 );

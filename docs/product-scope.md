@@ -46,8 +46,8 @@ selected wallet, using fresh Phoenix account/margin data. P&L excludes fees and
 funding and updates with account refreshes. It is not computed from trade-price
 candles. Historical fill markers, draggable orders/TP/SL and a full chart trading
 workspace remain out of scope.
-See [the reference-based UI direction](ui-direction.md) for the screen map and
-the proposed implementation sequence.
+See the [design system](design-system.md) for the implemented screen layout and
+shared interface conventions.
 
 ## Additions from the creator
 

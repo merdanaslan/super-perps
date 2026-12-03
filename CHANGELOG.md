@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Keep video outlines, generation prompts and early UI/implementation plans local
+  to the maintainer; simplify the public README and current release checklist.
+- Document optional phone testing, use the published repository link in About,
+  and improve its button spacing.
+- Classify additional Phoenix stock markets and keep the withdrawal route arrow
+  centered when switching between wallet and Phoenix collateral.
+- Restrict test discovery to source directories so generated builds and local
+  review copies do not run as duplicate tests.
+
 - Apply compatible Privy, WebSocket and build-tool dependency fixes; document the
   remaining transitive Zod advisory and verify its absence from emitted builds.
 - Correct optional dependency lock entries for reproducible clean installs and

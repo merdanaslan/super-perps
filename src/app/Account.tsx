@@ -179,7 +179,12 @@ export function Account({ close }: { close: () => void }) {
           Built for learning, experimenting and making it your own.
         </p>
         {repo ? (
-          <a className="secondary-button full-width" href={repo} target="_blank" rel="noreferrer">
+          <a
+            className="secondary-button full-width repository-link"
+            href={repo}
+            target="_blank"
+            rel="noreferrer"
+          >
             <Code2 size={18} />
             View repository
             <ExternalLink size={15} />

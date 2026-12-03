@@ -107,8 +107,8 @@ The fresh-install disk-space failure recorded here was resolved in the final pas
   and chart/dock clearance. The configured anonymous preview had no captured
   console errors or warnings during these checks. No transaction was signed.
 - Updated the three anonymous README captures and asset source/license notices.
-  See the [visual QA record](../../design-qa.md). This is browser evidence, not a new
-  physical iPhone/Android or funded acceptance run. Publishing remains deferred.
+  These browser checks did not establish new physical iPhone/Android or funded
+  acceptance. Publishing was still deferred at this checkpoint.
 
 ## Shared surfaces — 31 October 2026
 

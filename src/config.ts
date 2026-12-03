@@ -15,7 +15,8 @@ export const config = {
   solanaWsUrl: configuredWs
     ? new URL(configuredWs, origin).href.replace(/^http/, 'ws')
     : rpcUrl.replace(/^http/, 'ws'),
-  repositoryUrl: import.meta.env.VITE_REPOSITORY_URL?.trim() || '',
+  repositoryUrl:
+    import.meta.env.VITE_REPOSITORY_URL?.trim() || 'https://github.com/merdanaslan/super-perps',
   // Public Flight settings, validated in trading/monetization.ts. Both blank disables
   // routing; a registered authority plus "0" keeps routing without an app builder fee.
   builderAuthority: import.meta.env.VITE_PHOENIX_BUILDER_AUTHORITY?.trim() || '',

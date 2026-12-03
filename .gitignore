@@ -17,3 +17,12 @@ output/
 *.pem
 *.key
 *.p12
+
+# Maintainer-only video, artwork and early planning notes.
+/docs/video-walkthrough.md
+/docs/video-diagram-plan.md
+/docs/brand-prompts.md
+/docs/ui-direction.md
+/docs/ui-shortlist.md
+/docs/implementation-plan.md
+/design-qa.md
