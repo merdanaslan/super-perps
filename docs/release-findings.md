@@ -1,25 +1,83 @@
-# Open release findings — updated 3 December 2026
+# Release findings — updated 3 December 2026
 
-## Repository-only checkpoint — 3 December 2026
+## Current sharing review — 3 December 2026
 
-The project is now distributed for local development and forks, with no maintained
-hosted demo. Removing the hosting plan does not resolve dependency advisories.
-After removing `@vercel/analytics`, a fresh `npm audit --json` reports **41 affected
-package entries: 38 high and 3 moderate, with no low or critical entries**.
-These are affected dependency-tree entries, not 41 independent vulnerabilities.
+**Suitable to share as an educational source example, with the remaining
+advisory disclosed below.** This is a scoped code and dependency review, not an
+independent security audit or approval for unattended funded use. There is no
+maintained hosted demo.
 
-The current report names seven advisory families: `decode-uri-component`, `glob`,
-`hono`, `minimatch`, `terser`, `ws` and `zod`. In particular, the November assessment
-below is no longer a complete exposure review: `ws` is a direct dependency of the
-local/optional hosted relay, and it now has a reported denial-of-service advisory.
-The audit suggests fixes, including an updated Privy SDK, but those upgrades have
-not been applied or compatibility-tested in this distribution change.
+The review started from published commit `e73b0b41ab5456dff4ebd83ce1026c617ab39aed`.
+A fresh audit reported **49 affected dependency-tree entries: 45 high and 4
+moderate**. After compatible updates, it reports **10 high entries, all tracing
+to one Zod advisory; no critical, moderate or low entries**. These are dependency
+tree counts, not ten independent vulnerabilities. The earlier same-day report
+of 41 entries is superseded by this fresh scan.
 
-The audit gate remains enabled and failing. A separate dependency update and
-exposure review is the next security-maintenance task before recommending funded
-use or public hosting of a fork. The dated analysis below remains useful history;
-its claims about the latest available versions or absence of fixes are specific
-to November and should not be read as current registry results.
+### Resolved in this review
+
+- Updated Privy from 3.51.0 to 3.52.2. Its updated dependency tree removes the
+  affected decoder and Hono paths and uses patched Zod 4 for Privy's API schemas.
+- Updated the directly used WebSocket relay library to `ws` 8.23.1 and patched
+  transitive copies. This addresses the
+  [automatic-pong memory exhaustion advisory](https://github.com/advisories/GHSA-37g9-w4hg-h9qr),
+  which was relevant to the local/optional hosted relay.
+- Updated the existing Workbox `glob` override to 14.0.7, `minimatch` to 11.0.10,
+  and the locked Terser to 5.51.4. No forced major-version SDK downgrade or audit
+  suppression was applied.
+- Restored two dependency entries omitted by npm's optional-dependency resolution
+  (`@coinbase/cdp-sdk`'s Solana Kit and Axios). A clean `npm ci` and
+  `npm ls --all` now pass. The app's direct Solana Kit version remains 8.5.0.
+- Removed the obsolete UUID override and its two compatibility tests because
+  the updated tree no longer contains UUID. Regenerated the dependency notices.
+
+### Remaining advisory and observed exposure
+
+[GHSA-mrhx-c7xc-m3w5](https://github.com/advisories/GHSA-mrhx-c7xc-m3w5) affects
+Zod versions below 4.6.6. `@reown/appkit-wallet` 1.8.19 pins Zod 3.22.4 through
+Privy's WalletConnect dependency. As checked on this date, the current Privy
+release is 3.52.2; even Reown's latest wallet package still declares Zod 3.22.4.
+A blanket override to Zod 4 would cross an incompatible major-version boundary.
+
+WalletConnect is disabled in this app. Emitted-module inspection of both the
+public-only and placeholder-provider production builds found **no affected Zod 3
+modules**. The provider build includes patched Zod 4.6.7; some Reown utilities
+remain included, so this is not a claim that the entire Reown tree disappears.
+The server relay imports neither Reown nor Zod. No runtime path for this advisory
+was identified in the reviewed configuration. The affected package remains
+installed and flagged; reassess when enabling connectors or changing the build.
+
+`npm run audit:release` intentionally still exits nonzero. Sharing the source with
+this limitation is reasonable; do not describe the dependency tree as free of
+known vulnerabilities or recommend funded use without testing the fork's actual
+provider configuration and recovery behavior.
+
+### Source and privacy checks
+
+- Gitleaks 8.30.1 scanned the history reachable from fetched `origin` branches
+  (20 commits), with no secret findings. A separate comparison against local
+  configuration values and URL credential components found no matches in 327
+  unique historical blobs. No environment files, private-key files or generated
+  browser builds were found in that history.
+- Reviewed all 16 published JPEG screenshots and all four GIF frames. No connected
+  wallet details or credentials were visible, and the JPEG files contain no EXIF
+  fields. Historical screenshots remain explicitly labelled as dated captures.
+- Both production builds passed the private-RPC build guard. A separate scan of
+  their 27 public-build and 335 provider-build files found neither local private
+  configuration values nor the server-only sentinel used for the provider build.
+- Reviewed relay login/origin enforcement, bounded RPC/WebSocket access, exact
+  transaction-message signing, pending-receipt recovery and static-only PWA
+  caching. Existing regression tests cover these boundaries; no transaction was
+  signed or submitted during this review.
+
+Secret scans detect known patterns and configured values, not every possible
+secret. The review does not certify third-party services, authenticated wallet
+behavior, physical-device behavior or resistance to every attack. Localhost
+still connects to mainnet when funding/trading is configured.
+
+Validation and instructions are recorded in [release readiness](release-checklist.md).
+The dated sections below preserve earlier findings; their version counts and
+release plans are historical.
 
 ## Historical assessment — 3 November 2026
 

@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Apply compatible Privy, WebSocket and build-tool dependency fixes; document the
+  remaining transitive Zod advisory and verify its absence from emitted builds.
+- Correct optional dependency lock entries for reproducible clean installs and
+  remove the obsolete UUID override and its compatibility tests.
+- Recheck public Git history, screenshots, browser artifacts and local setup for
+  sharing, and update the README and security findings with the review limits.
+
 - Distribute the project as an educational source example for localhost and forks,
   with no maintained hosted demo or planned first-party production launch.
 - Remove Vercel Web Analytics, its configuration and dependency. Retain optional
