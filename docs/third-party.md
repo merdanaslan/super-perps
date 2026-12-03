@@ -15,8 +15,8 @@ Current direct runtime dependencies:
 
 | Package                                                        | Declared license | Purpose                                                           |
 | -------------------------------------------------------------- | ---------------- | ----------------------------------------------------------------- |
-| `@ellipsis-labs/rise` 0.6.2                                    | MIT              | Official Phoenix perpetuals client and instruction builders       |
-| `@solana/kit` 8.5.0                                            | MIT              | Solana types, addresses and codecs                                |
+| `@ellipsis-labs/rise` 0.8.2                                    | MIT              | Official Phoenix perpetuals client and instruction builders       |
+| `@solana/kit` 8.6.0                                            | MIT              | Solana types, addresses and codecs                                |
 | `@solana-program/compute-budget` 0.20.0                        | Apache-2.0       | Simulated compute-unit and priority-fee instructions              |
 | `@solana-program/memo` 0.16.0, `system` 0.16.0, `token` 0.18.0 | Apache-2.0       | Required peers for Privy's Solana browser modules                 |
 | `@privy-io/react-auth` 3.52.2                                  | Apache-2.0       | Optional wallet onboarding SDK; hosted service terms are separate |
@@ -24,8 +24,8 @@ Current direct runtime dependencies:
 | `react`, `react-dom` 19.3.1                                    | MIT              | Browser application                                               |
 | `lightweight-charts` 5.2.1                                     | Apache-2.0       | Candlesticks; Phoenix supplies the OHLC data                      |
 | `@base-ui/react` 1.9.0                                         | MIT              | Accessible dialog primitives for mobile sheets                    |
-| `lucide-react` 1.61.0                                          | ISC              | Interface icons                                                   |
-| `motion` 14.7.1                                                | MIT              | Reduced-motion-aware hero entrance and tab selection indicators   |
+| `lucide-react` 1.66.0                                          | ISC              | Interface icons                                                   |
+| `motion` 14.14.0                                               | MIT              | Reduced-motion-aware hero entrance and tab selection indicators   |
 | `qrcode.react` 4.2.0                                           | ISC              | QR handoff on hosted HTTPS origins                                |
 | `jose` 6.2.15                                                  | MIT              | Server-only Privy JWT verification against public JWKS            |
 | `ws` 8.23.1                                                    | MIT              | Server-only authenticated WebSocket relay                         |

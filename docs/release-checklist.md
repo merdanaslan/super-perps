@@ -15,8 +15,10 @@ Vercel launch. Localhost still connects to Solana mainnet when trading is config
   and the server import path. This observation is specific to this configuration;
   it is not a patch or a guarantee about forks that enable other connectors.
 - The maintainer reported that the latest physical-phone test worked, including
-  the UI adjustments made on 3 December. That report is separate from the
-  automated checks; this review did not sign or submit a transaction.
+  the UI adjustments made on 3 December. That test predates the subsequent
+  dependency maintenance update. The update passed 495 automated tests, both
+  production build variants and public/unsigned transaction probes; it has not
+  been retested with a funded wallet on a physical phone.
 - The source is suitable to share as an experimental educational reference with
   these limitations disclosed. It has not received an independent security audit.
 

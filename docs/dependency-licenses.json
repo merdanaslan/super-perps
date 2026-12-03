@@ -1,6 +1,6 @@
 {
   "description": "Installed production dependency inventory. Metadata is not a legal assessment. Missing texts and custom terms need review; packages retain their own licenses.",
-  "lockfileSha256": "5ca94abfa04445dcdf151b6e1917e27645a0a33a6a414ddcf986f06011d247d4",
+  "lockfileSha256": "f06d8a40485fc21e428d98f3d6f1a7fcb7ec073e7baf067a7015f5c7fbd10266",
   "packages": [
     {
       "name": "@adraffy/ens-normalize",
@@ -76,7 +76,7 @@
     },
     {
       "name": "@ellipsis-labs/rise",
-      "version": "0.6.2",
+      "version": "0.8.2",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -594,23 +594,7 @@
     },
     {
       "name": "@solana/accounts",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/accounts",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/addresses",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -626,23 +610,7 @@
     },
     {
       "name": "@solana/assertions",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/assertions",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/codecs-core",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -658,23 +626,7 @@
     },
     {
       "name": "@solana/codecs-data-structures",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/codecs-data-structures",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/codecs-numbers",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -690,23 +642,7 @@
     },
     {
       "name": "@solana/codecs-strings",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/codecs-strings",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/codecs",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -722,23 +658,7 @@
     },
     {
       "name": "@solana/errors",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/errors",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/fast-stable-stringify",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -754,23 +674,7 @@
     },
     {
       "name": "@solana/fixed-points",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/fixed-points",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/functional",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -786,23 +690,7 @@
     },
     {
       "name": "@solana/instruction-plans",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/instruction-plans",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/instructions",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -818,23 +706,7 @@
     },
     {
       "name": "@solana/keys",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/keys",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/kit",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -850,23 +722,7 @@
     },
     {
       "name": "@solana/nominal-types",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/nominal-types",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/offchain-messages",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -882,23 +738,7 @@
     },
     {
       "name": "@solana/options",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/options",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/plugin-core",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -914,23 +754,7 @@
     },
     {
       "name": "@solana/plugin-interfaces",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/plugin-interfaces",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/program-client-core",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -946,23 +770,7 @@
     },
     {
       "name": "@solana/programs",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/programs",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/promises",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -978,23 +786,7 @@
     },
     {
       "name": "@solana/rpc-api",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/rpc-api",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/rpc-parsed-types",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -1010,23 +802,7 @@
     },
     {
       "name": "@solana/rpc-spec-types",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/rpc-spec-types",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/rpc-spec",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -1042,23 +818,7 @@
     },
     {
       "name": "@solana/rpc-subscriptions-api",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/rpc-subscriptions-api",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/rpc-subscriptions-channel-websocket",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -1074,23 +834,7 @@
     },
     {
       "name": "@solana/rpc-subscriptions-spec",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/rpc-subscriptions-spec",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/rpc-subscriptions",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -1106,23 +850,7 @@
     },
     {
       "name": "@solana/rpc-transformers",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/rpc-transformers",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/rpc-transport-http",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -1138,23 +866,7 @@
     },
     {
       "name": "@solana/rpc-types",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/rpc-types",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/rpc",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -1170,23 +882,7 @@
     },
     {
       "name": "@solana/signers",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/signers",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/subscribable",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -1202,23 +898,7 @@
     },
     {
       "name": "@solana/sysvars",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/sysvars",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/transaction-confirmation",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -1234,14 +914,6 @@
     },
     {
       "name": "@solana/transaction-introspection",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/transaction-introspection",
       "version": "8.6.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
@@ -1250,23 +922,7 @@
     },
     {
       "name": "@solana/transaction-messages",
-      "version": "8.5.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/transaction-messages",
       "version": "8.6.0",
-      "declaredLicense": "MIT",
-      "licenseFiles": [
-        "LICENSE"
-      ]
-    },
-    {
-      "name": "@solana/transactions",
-      "version": "8.5.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
@@ -2174,7 +1830,7 @@
     },
     {
       "name": "framer-motion",
-      "version": "14.7.1",
+      "version": "14.14.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE.md"
@@ -2437,7 +2093,7 @@
     },
     {
       "name": "lucide-react",
-      "version": "1.61.0",
+      "version": "1.66.0",
       "declaredLicense": "ISC",
       "licenseFiles": [
         "LICENSE"
@@ -2493,7 +2149,7 @@
     },
     {
       "name": "motion-dom",
-      "version": "14.7.1",
+      "version": "14.14.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE.md"
@@ -2509,7 +2165,7 @@
     },
     {
       "name": "motion",
-      "version": "14.7.1",
+      "version": "14.14.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE.md"
@@ -3076,10 +2732,11 @@
     },
     {
       "name": "typescript",
-      "version": "5.9.3",
+      "version": "7.0.2",
       "declaredLicense": "Apache-2.0",
       "licenseFiles": [
-        "LICENSE.txt"
+        "LICENSE",
+        "NOTICE.txt"
       ]
     },
     {
@@ -3114,7 +2771,7 @@
     },
     {
       "name": "undici-types",
-      "version": "8.12.3",
+      "version": "8.14.0",
       "declaredLicense": "MIT",
       "licenseFiles": [
         "LICENSE"
