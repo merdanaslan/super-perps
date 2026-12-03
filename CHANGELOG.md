@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Update Phoenix Rise to 0.8.2, Solana Kit to 8.6.0, Motion to 14.14.0,
+  Lucide to 1.66.0 and TypeScript to 7.0.2; refresh dependency notices and
+  pinned checkout/setup-node actions. Existing app source and approval safeguards
+  are unchanged. The documented transitive Zod advisory remains open.
 - Keep video outlines, generation prompts and early UI/implementation plans local
   to the maintainer; simplify the public README and current release checklist.
 - Document optional phone testing, use the published repository link in About,

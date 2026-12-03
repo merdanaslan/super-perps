@@ -27,9 +27,32 @@ of 41 entries is superseded by this fresh scan.
   suppression was applied.
 - Restored two dependency entries omitted by npm's optional-dependency resolution
   (`@coinbase/cdp-sdk`'s Solana Kit and Axios). A clean `npm ci` and
-  `npm ls --all` now pass. The app's direct Solana Kit version remains 8.5.0.
+  `npm ls --all` now pass. This initial repair retained Solana Kit 8.5.0;
+  the later maintenance review below updates it to 8.6.0.
 - Removed the obsolete UUID override and its two compatibility tests because
   the updated tree no longer contains UUID. Regenerated the dependency notices.
+
+### Dependency maintenance review — 3 December 2026
+
+Reviewed the seven outstanding Dependabot proposals together on the current
+source: Phoenix Rise 0.8.2, Solana Kit 8.6.0, Motion 14.14.0, Lucide 1.66.0,
+TypeScript 7.0.2, checkout 7.0.1 and setup-node 7.1.0. The GitHub Actions remain
+pinned to commit hashes with read-only permissions and checkout credentials
+disabled. No application source changes were needed.
+
+A clean Node 24 install, dependency-tree validation, all 495 tests, repository
+checks, both production build variants and compiled server imports passed.
+Public Phoenix reads and unsigned construction of setup, funding, trading,
+cancellation and TP/SL transactions passed the probe's construction checks.
+Simulation of the unfunded probe account returned the expected `AccountNotFound`;
+no transaction was signed or submitted. The maintainer's earlier phone test
+predates these dependency updates and is not a funded execution test of them.
+
+The regenerated inventory contains 369 production package/version entries.
+The audit still reports the same 10 high entries from the advisory below.
+Repeated emitted-module inspection found no affected Zod 3 modules in either
+build; both contain patched Zod 4.6.7. The private-RPC build guard and a separate
+sentinel scan passed for both variants.
 
 ### Remaining advisory and observed exposure
 
