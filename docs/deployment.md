@@ -1,5 +1,10 @@
 # Hosting a fork
 
+**Optional reference for fork owners.** The upstream project is distributed as
+source code for localhost and does not provide a maintained hosted demo. You do
+not need Vercel or any hosting account to follow the [quick start](../README.md#quick-start).
+The local Vite server already includes the authenticated HTTP/WebSocket relay.
+
 This is a React/Vite PWA with a small Node HTTP/WebSocket RPC relay. No database,
 paymaster, wallet private key or Privy app secret is needed. Phoenix and Privy are
 external services. Mainnet transactions still require user approval. Review
@@ -29,6 +34,14 @@ external services. Mainnet transactions still require user approval. Review
 
 ## Vercel
 
+The retained `api/` adapters and `vercel.json` are optional reference code.
+Automatic Git deployments are disabled with
+[`git.deploymentEnabled: false`](https://vercel.com/docs/project-configuration/git-configuration#turning-off-all-automatic-deployments).
+If you deliberately deploy your own fork, change that setting to `true` (or remove
+the `git` block) and configure your own project and providers first. That setting
+does not delete or disable an already-deployed website; existing hosting is managed
+separately in its owner's account.
+
 The included `vercel.json` defines the Vite build, `dist` output, direct navigation
 to the supported app routes, cache headers, Fluid compute and function durations.
 Import your repository, select Node 24, and configure the variables above. The file prepares the project for
@@ -39,25 +52,8 @@ host compiles the server files. Local Vite can load the TypeScript sources
 directly, so CI also imports the compiled API entry points to catch deployment-only
 module resolution errors.
 
-### Optional basic analytics
-
-Enable **Web Analytics** in your Vercel project's Analytics dashboard, then set
-`VITE_WEB_ANALYTICS_ENABLED=true` for the intended deployment environment and
-redeploy. The included React integration reports visitors and page views to that
-deployment's own Vercel project. Leave the flag blank on other hosts or to disable
-tracking; the local development server never loads the analytics script.
-
-This starter sends no custom events, wallet addresses, email addresses, balances
-or transaction details. It strips query strings and fragments from page-view URLs
-and excludes the integration lab and unknown paths. Query-based tab and market
-changes are not reported as separate pages. Basic analytics is not a record of
-individual button clicks or trade execution.
-
-Use the dashboard's environment filter to distinguish Preview testing from
-Production visits. Content blockers can prevent collection. See
-[Vercel's setup guide](https://vercel.com/docs/analytics/quickstart),
-[data handling](https://vercel.com/docs/analytics/privacy-policy) and
-[plan limits](https://vercel.com/docs/analytics/limits-and-pricing).
+The app does not include visit analytics. Fork owners who add analytics are
+responsible for their own integration and data handling.
 
 ### GitHub and production updates
 

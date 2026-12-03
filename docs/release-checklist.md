@@ -1,8 +1,52 @@
-# Release readiness — 0.1.0 candidate
+# Educational source readiness — 0.1.0 candidate
 
-Updated 4 November 2026. This is the current release summary; older dated
-verification notes are historical observations. Source preparation and automated
-checks are distinct from publishing a repository or clearing a funded deployment.
+Updated 3 December 2026. The current distribution target is the public repository,
+local development and forks. There is no maintained hosted demo or planned
+first-party Vercel production launch. The dated hosting milestones below record
+earlier work and are not remaining tasks for this distribution.
+
+## Repository-only distribution — 3 December 2026
+
+- The source is already published at [merdanaslan/super-perps](https://github.com/merdanaslan/super-perps).
+  The README now starts with cloning, local startup and the desktop phone preview.
+- Public markets work without credentials. Login, wallet balances and trading use
+  the fork owner's provider accounts; the local Vite server includes the RPC relay.
+  Localhost still connects to mainnet and is not a paper-trading environment.
+- Removed the hosted-website placeholder and Vercel Web Analytics. The optional
+  hosting adapters remain reference code for forks; automatic Vercel Git
+  deployments are disabled in `vercel.json`.
+- Disconnected the upstream repository from Vercel and published a project-wide
+  deny rule for its retired previews. The project and deployment history were
+  retained; there is no production deployment to promote.
+- Verified **497 tests across 47 files**, TypeScript, repository hygiene, the
+  dependency tree and generated license notices. Both the public build and a
+  provider build using placeholder configuration pass. A local copy with only
+  `.env.example` defaults loaded Home and live Markets in the desktop phone preview;
+  sign-in was correctly unavailable. No transaction was signed or submitted.
+- The fresh dependency audit reports **41 affected entries: 38 high and 3
+  moderate**. The gate remains failing; the [updated findings](release-findings.md)
+  distinguish this result from the November exposure assessment.
+- Financial and recovery safeguards remain part of the example. Keeping the app
+  local does not resolve dependency advisories or make mainnet transactions risk-free.
+- Before contributing changes, run the [checks](../CONTRIBUTING.md#before-a-pull-request).
+  Before enabling funded use in any fork, review the [dependency findings](release-findings.md)
+  and test your own provider configuration and transaction recovery.
+
+## Last implementation checkpoint — 5 November 2026
+
+- Fixed timeframe switching by buffering live candles until initial history arrives.
+  Removed the redundant order-value card and conversion line; the confirmation
+  review retains the actual executable quantity.
+- The recorded source checks passed 499 tests, the build and license checks. The
+  former Vercel preview passed 19 hosted HTTP/WebSocket access checks. These are
+  dated results, not a fresh December dependency audit or funded execution test.
+- The maintainer had reported successful limit-order, TP/SL and withdrawal tests.
+  The latest submission-reliability change still needed fresh on-device confirmation.
+
+## Historical checks
+
+The sections below preserve earlier evidence and release plans. Their references
+to a future hosted launch are superseded by the repository-only scope above.
 
 ## Phone-test follow-up — 4 November 2026
 

@@ -19,10 +19,10 @@
   <a href="docs/release-checklist.md">Release status</a>
 </p>
 
-<!-- Replace this placeholder with the permanent HTTPS website after deployment. -->
-<p align="center"><strong>Website:</strong> coming soon · <a href="LICENSE">MIT license</a></p>
+<p align="center"><strong>Run locally · Learn · Fork</strong> · <a href="LICENSE">MIT license</a></p>
 
-Learn from the implementation, fork it, or use individual parts in your own app.
+This project is distributed as source code, with no maintained hosted demo.
+Run it on localhost, learn from the implementation, fork it, or use individual parts in your own app.
 Public market browsing works without credentials; wallet onboarding and trading
 use your own provider configuration. The trading interface is designed for
 phones, with a QR handoff for desktop visitors.
@@ -34,7 +34,7 @@ phones, with a QR handoff for desktop visitors.
 > cause losses. It is not financial advice and is provided **as is**, without
 > warranties, under the [MIT license](LICENSE). Review and test any fork before use.
 
-**0.1.0 release candidate.** See [release readiness](docs/release-checklist.md)
+**0.1.0 educational source candidate.** See [release readiness](docs/release-checklist.md)
 for documented testing, dependency findings and remaining acceptance checks.
 
 ## Interface
@@ -91,7 +91,8 @@ for the intended boundaries and [monetization](docs/monetization.md) for fee det
 
 Use **Node 24** with npm. If you manage Node with nvm, run `nvm use` in the
 cloned folder; other Node version managers work too. Run these commands yourself,
-or ask your coding agent to run them. Public market browsing needs no credentials.
+or ask your coding agent to run them. Public market browsing needs an internet
+connection but no credentials, Vercel account, or deployment.
 
 ```sh
 git clone https://github.com/merdanaslan/super-perps.git
@@ -101,33 +102,38 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Open [the local app](http://127.0.0.1:5173). On a desktop, use
-[the development phone preview](http://127.0.0.1:5173/?preview=mobile).
-Production ignores `preview=mobile`; the viewport handoff is a layout choice,
-not device authentication or an access restriction.
+Open [the desktop phone preview](http://127.0.0.1:5173/?preview=mobile) to explore
+the full mobile interface on your computer. The regular [local app](http://127.0.0.1:5173)
+uses the phone layout at narrow viewport widths and shows a phone handoff on wider
+screens. No phone or public URL is required for the development preview.
 
 To enable login and transactions, follow [configuration](docs/configuration.md)
 and [wallet setup](docs/wallet-setup.md). Use your own public Privy App ID and
 private server `SOLANA_RPC_URL`. The included authenticated HTTP/WebSocket relay
-keeps provider credentials out of the browser. Optional builder fees and referrals are off by default.
+keeps provider credentials out of the browser and runs inside the local Vite server.
+Optional builder fees and referrals are off by default.
 **All `VITE_*` values are public: never put wallet keys or server secrets in them.**
+
+Localhost runs the real app against **Solana mainnet**; it is not a paper-trading
+simulator. Browsing does not sign transactions. Configured funding and trading
+actions still require review and approval and can move real funds.
+
+To inspect an optimized build locally:
 
 ```sh
 npm run build
 npm run preview
 ```
 
-Production preview runs on port 4173. For an installed phone test, follow the
-[HTTPS/PWA guide](docs/pwa-testing.md). For hosting, see
-[deployment](docs/deployment.md); a Vercel configuration is included.
-Optional [basic Web Analytics](docs/deployment.md#optional-basic-analytics) can
-count hosted visits and page views. It is disabled by default in forks.
+The built app runs at [127.0.0.1:4173](http://127.0.0.1:4173). Use your browser's
+device toolbar at a phone width (for example 390px); built previews ignore
+`preview=mobile`. The [phone/PWA guide](docs/pwa-testing.md) explains optional
+testing on a physical phone using a temporary HTTPS tunnel.
 
-A public fork does not change this project's hosted site. When using Vercel's
-Git integration, only changes pushed or merged into your configured production
-branch update production. See [deployment controls](docs/deployment.md#github-and-production-updates)
-and [public versus private configuration](docs/configuration.md#what-is-public)
-before connecting providers or enabling automatic deployments.
+The starter includes no visit analytics. Hosting is optional for fork owners;
+the [hosting reference](docs/deployment.md) covers the retained adapters and
+provider requirements. Automatic Vercel Git deployments are disabled in the
+included configuration.
 
 ## Builder codes and app fees
 
@@ -169,18 +175,18 @@ implementation and [funding design](docs/funding-abstraction.md) for the decisio
 
 ## Code map
 
-| Path                                                                                   | Responsibility                                                       |
-| -------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| [`src/app/`](src/app/)                                                                 | Screens, reusable UI, routing and public market streams              |
-| [`src/trading/types.ts`](src/trading/types.ts)                                         | Action, account and review contracts, including amount units         |
-| [`src/trading/service.ts`](src/trading/service.ts)                                     | Phoenix account reads, SDK margin calculations and action builders   |
-| [`src/trading/context.tsx`](src/trading/context.tsx)                                   | Review lifecycle, account refresh, cross-tab locking and recovery    |
-| [`src/trading/chain.ts`](src/trading/chain.ts), [`execute.ts`](src/trading/execute.ts) | Simulation, exact-message signing checks and submission              |
-| [`src/phoenix/`](src/phoenix/)                                                         | Canonical markets, exact amount validation and presentation adapters |
-| [`src/wallet/`](src/wallet/)                                                           | Privy integration, app-wallet resolution and signing boundary        |
-| [`api/`](api/), [`server/`](server/)                                                   | Hosted entry points, authenticated RPC relay and credential guards   |
-| [`src/pwa/`](src/pwa/)                                                                 | Static-only cache, offline state and deferred updates                |
-| [`src/lab/`](src/lab/), [`scripts/`](scripts/)                                         | Unsigned diagnostics and repository checks                           |
+| Path                                                                                   | Responsibility                                                                 |
+| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| [`src/app/`](src/app/)                                                                 | Screens, reusable UI, routing and public market streams                        |
+| [`src/trading/types.ts`](src/trading/types.ts)                                         | Action, account and review contracts, including amount units                   |
+| [`src/trading/service.ts`](src/trading/service.ts)                                     | Phoenix account reads, SDK margin calculations and action builders             |
+| [`src/trading/context.tsx`](src/trading/context.tsx)                                   | Review lifecycle, account refresh, cross-tab locking and recovery              |
+| [`src/trading/chain.ts`](src/trading/chain.ts), [`execute.ts`](src/trading/execute.ts) | Simulation, exact-message signing checks and submission                        |
+| [`src/phoenix/`](src/phoenix/)                                                         | Canonical markets, exact amount validation and presentation adapters           |
+| [`src/wallet/`](src/wallet/)                                                           | Privy integration, app-wallet resolution and signing boundary                  |
+| [`server/`](server/), [`api/`](api/)                                                   | Local authenticated RPC relay, credential guards and optional hosting adapters |
+| [`src/pwa/`](src/pwa/)                                                                 | Static-only cache, offline state and deferred updates                          |
+| [`src/lab/`](src/lab/), [`scripts/`](scripts/)                                         | Unsigned diagnostics and repository checks                                     |
 
 Start with the [architecture guide](docs/architecture.md) for the provider tree,
 data flow, transaction safeguards and suggested extension points. The

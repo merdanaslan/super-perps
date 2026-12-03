@@ -13,7 +13,8 @@ credentials. For the desktop development preview, open
 
 For wallet features, configure your own public Privy App ID and private server
 RPC settings; follow [configuration](docs/configuration.md) and
-[wallet setup](docs/wallet-setup.md). The same relay runs locally and on Vercel.
+[wallet setup](docs/wallet-setup.md). The relay runs inside the local Vite server;
+no hosted backend is needed. Hosting adapters are optional reference code for forks.
 All `VITE_*` values are public. Never commit credentials, local provider
 configuration, wallet exports or authenticated diagnostic captures. Keep
 diagnostic output in ignored `output/`.
