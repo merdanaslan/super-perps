@@ -4,6 +4,9 @@ New here? Start with the [project README](../README.md), then choose a path belo
 The app is an educational mainnet starter; local tests and historical reports
 are not a security audit or proof of every trading outcome.
 
+The project is distributed through the repository for localhost and forks.
+There is no maintained hosted demo or pending first-party Vercel launch.
+
 ## Run, configure and test
 
 | Guide                                                       | Use it for                                                         |
@@ -12,7 +15,7 @@ are not a security audit or proof of every trading outcome.
 | [Wallet setup](wallet-setup.md)                             | Privy email onboarding, embedded wallets and provider settings     |
 | [Private RPC relay](rpc-relay.md)                           | Login verification, HTTP/WebSocket policy and hosting limits       |
 | [Phone and PWA testing](pwa-testing.md)                     | HTTPS tunnel, installation, keyboard and device checks             |
-| [Deployment](deployment.md)                                 | Vercel functions, static UI, direct routes and update behavior     |
+| [Optional hosting reference](deployment.md)                 | Adapters and deployment considerations if you host your own fork   |
 | [Release readiness](release-checklist.md)                   | Current verification, user-reported flows and remaining gates      |
 | [Release findings](release-findings.md)                     | Known dependency and runtime findings                              |
 | [2 November security review](security-review-2026-11-02.md) | Review scope, resolved issues, secret scans and open release gates |

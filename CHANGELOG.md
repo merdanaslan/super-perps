@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Distribute the project as an educational source example for localhost and forks,
+  with no maintained hosted demo or planned first-party production launch.
+- Remove Vercel Web Analytics, its configuration and dependency. Retain optional
+  hosting adapters for forks and disable automatic Vercel Git deployments.
+- Make the desktop development preview and optional local wallet setup the main
+  README path; distinguish localhost mainnet use from paper trading.
 - Stream Phoenix's open candles into Lightweight Charts, with REST history/recovery,
   protection against older snapshots and in-place updates that preserve chart zoom.
 - Buffer live candles until timeframe history is ready to prevent a single-candle flash.
@@ -9,8 +15,6 @@
   quantity in the confirmation review and explain lot rounding in the unit selector.
 - Remove the two-retry RPC submission cap and surface explicit preflight
   rejections immediately, while preserving pending recovery for uncertain sends.
-- Add optional basic Vercel Web Analytics for hosted visits, with URL redaction
-  and no custom events. Tracking is disabled by default and in local development.
 - Correct Zod peer resolution in the lockfile without changing package versions,
   and check dependency-tree validity in CI. Document which remaining advisory
   paths are included in the browser, server and build tooling.
