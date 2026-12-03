@@ -5,6 +5,31 @@ local development and forks. There is no maintained hosted demo or planned
 first-party Vercel production launch. The dated hosting milestones below record
 earlier work and are not remaining tasks for this distribution.
 
+## Latest sharing checks — 3 December 2026
+
+- Reviewed the README's clone/startup instructions, public configuration,
+  localhost mainnet warning, source licensing and optional hosting boundaries.
+- A clean `npm ci`, dependency-tree validation, **495 tests across 47 files**,
+  TypeScript and compiled server imports pass. Two obsolete UUID compatibility
+  tests were removed with the now-unused dependency override.
+- A browser check with only the public template configuration loaded Home,
+  live Markets, the SOL order book and the chart. Sign-in was disabled as intended.
+  This was a local desktop phone-preview check, not authenticated or funded testing.
+- Public-only and placeholder-provider production builds pass. The generated
+  license inventory now covers 412 production package/version entries; missing
+  license texts and custom terms remain disclosed.
+- Scanned public Git history, current source, build artifacts and published
+  screenshots. No project credentials or private configuration were found in
+  the reviewed publication material. See the [scope and limits](release-findings.md).
+- Compatible dependency fixes reduced the fresh audit from **49 affected entries
+  to 10 high entries**, all from the remaining transitive Zod advisory. The
+  vulnerable version is absent from both emitted browser builds and the server
+  import path; it remains installed and the audit gate remains visibly failing.
+- The source is suitable to share as an educational reference with those findings
+  disclosed. No new authenticated login, funded transaction or phone acceptance
+  was performed after the wallet SDK update. Fork owners must verify their own
+  configuration before funded use.
+
 ## Repository-only distribution — 3 December 2026
 
 - The source is already published at [merdanaslan/super-perps](https://github.com/merdanaslan/super-perps).
@@ -23,9 +48,9 @@ earlier work and are not remaining tasks for this distribution.
   provider build using placeholder configuration pass. A local copy with only
   `.env.example` defaults loaded Home and live Markets in the desktop phone preview;
   sign-in was correctly unavailable. No transaction was signed or submitted.
-- The fresh dependency audit reports **41 affected entries: 38 high and 3
-  moderate**. The gate remains failing; the [updated findings](release-findings.md)
-  distinguish this result from the November exposure assessment.
+- The initial distribution-only audit reported **41 affected entries: 38 high
+  and 3 moderate**. The later sharing review above supersedes that count and
+  applies compatible fixes; see the [current findings](release-findings.md).
 - Financial and recovery safeguards remain part of the example. Keeping the app
   local does not resolve dependency advisories or make mainnet transactions risk-free.
 - Before contributing changes, run the [checks](../CONTRIBUTING.md#before-a-pull-request).

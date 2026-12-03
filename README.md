@@ -72,7 +72,7 @@ See [capture details](docs/images/README.md).
 | Monetization  | Optional verified Flight builder routing and operator-configured referrals                                |
 | Mobile shell  | Installable PWA, floating glass dock, safe areas, keyboard-aware sheets and reduced-motion support        |
 
-The MVP uses **USDC collateral, cross margin, account 0 / subaccount 0**.
+This version uses **USDC collateral, cross margin, account 0 / subaccount 0**.
 Market orders require a full fill within a 0.5% price bound. Isolated-only markets
 can be viewed but not traded. Native TP/SL triggers do not guarantee a fill.
 Equity includes unrealized P&L; free margin is a separate value.
@@ -202,8 +202,11 @@ npm run licenses:check # generated dependency inventory/notices
 npm run audit:release  # fails on high/critical dependency advisories
 ```
 
-`npm run release:check` runs all release gates. The audit currently has
-[open findings](docs/release-findings.md); CI deliberately keeps that gate visible.
+`npm run release:check` runs all release gates. As of 3 December 2026, the audit
+still reports ten high-severity dependency entries from one transitive Zod
+advisory. The affected version is absent from the reviewed browser builds and
+server import path, but the audit remains failing. See the
+[current findings and review limits](docs/release-findings.md).
 Automated tests use mocks and ephemeral keys, not live funds. The optional public
 probes construct unsigned transactions only; **never fund a probe address**.
 
