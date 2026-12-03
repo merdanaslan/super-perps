@@ -30,7 +30,6 @@ There is no maintained hosted demo or pending first-party Vercel launch.
 | [Monetization](monetization.md)                      | Optional builder fees and operator referrals                           |
 | [Design system](design-system.md)                    | Visual language, mobile layout and motion conventions                  |
 | [Brand assets](brand-assets.md)                      | Artwork provenance and third-party marks                               |
-| [Video walkthrough outline](video-walkthrough.md)    | A teaching sequence through the project                                |
 | [Contributing](../CONTRIBUTING.md)                   | Checks, conventions and pull requests                                  |
 | [Security](../SECURITY.md)                           | Vulnerability reporting and signing boundaries                         |
 | [Third-party inventory](third-party.md)              | Dependency licenses, custom terms and retained notices                 |
@@ -41,9 +40,7 @@ These records explain earlier decisions and observations. Read their dates and
 evidence labels; a historical screenshot, simulation or report is not a new
 live verification. For current release status, use [release readiness](release-checklist.md).
 
-- [Integration research](research.md) and [original implementation sequence](implementation-plan.md).
-- [UI direction](ui-direction.md), [component shortlist](ui-shortlist.md) and
-  [28 October UI review](history/ui-review-2026-10-28.md).
+- [Integration research](research.md) and [28 October UI review](history/ui-review-2026-10-28.md).
 - [Verification log](verification.md), [trade readiness](trade-readiness.md) and
   [29 October preflight](preflight-2026-10-29.md).
 - [Earlier release findings](history/release-findings-2026-10-28.md) and

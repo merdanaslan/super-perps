@@ -7,7 +7,7 @@ Superteam community, not a claim of official affiliation.
 
 The original artwork was made with the built-in Image Gen tool on 27–28 October;
 the current assets are Image Gen edits of those originals. No CEX illustrations
-or screenshot pixels are shipped. See the [exact edit prompts](brand-prompts.md).
+or screenshot pixels are shipped.
 
 | Asset               | File                                   | Use                                                                     |
 | ------------------- | -------------------------------------- | ----------------------------------------------------------------------- |

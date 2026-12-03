@@ -54,11 +54,6 @@ for documented testing, dependency findings and remaining acceptance checks.
   </p>
 </details>
 
-Screenshots and the GIF use actual app captures at a 390 × 844 browser viewport,
-without a connected wallet. The GIF cycles through four captured screens.
-Prices are historical snapshots; these images do not demonstrate trade execution.
-See [capture details](docs/images/README.md).
-
 ## What you can build on
 
 | Area          | Included                                                                                                  |
@@ -127,8 +122,14 @@ npm run preview
 
 The built app runs at [127.0.0.1:4173](http://127.0.0.1:4173). Use your browser's
 device toolbar at a phone width (for example 390px); built previews ignore
-`preview=mobile`. The [phone/PWA guide](docs/pwa-testing.md) explains optional
-testing on a physical phone using a temporary HTTPS tunnel.
+`preview=mobile`.
+
+**Test on your phone (optional):** Keep the local preview running, create a
+temporary HTTPS tunnel, then open its URL on your phone. You can also add it to
+your Home Screen to test the installed PWA. No deployment is needed. Follow the
+[phone-testing guide](docs/pwa-testing.md#optional-physical-phone-testing) for the
+tunnel commands and provider settings; the app does not require a particular
+tunnel service.
 
 The starter includes no visit analytics. Hosting is optional for fork owners;
 the [hosting reference](docs/deployment.md) covers the retained adapters and
@@ -202,10 +203,13 @@ npm run licenses:check # generated dependency inventory/notices
 npm run audit:release  # fails on high/critical dependency advisories
 ```
 
-`npm run release:check` runs all release gates. As of 3 December 2026, the audit
-still reports ten high-severity dependency entries from one transitive Zod
-advisory. The affected version is absent from the reviewed browser builds and
-server import path, but the audit remains failing. See the
+`npm run release:check` runs all release gates. GitHub reports code/build checks
+and the dependency audit separately. As of 3 December 2026, the code/build checks
+pass, while the audit reports ten high-severity dependency entries from **one
+transitive Zod advisory**. The affected version is absent from the reviewed browser
+builds and server import path, but remains installed. The audit intentionally
+fails on every run until that finding is resolved; a new red audit check does not
+mean that each commit introduced another vulnerability. See the
 [current findings and review limits](docs/release-findings.md).
 Automated tests use mocks and ephemeral keys, not live funds. The optional public
 probes construct unsigned transactions only; **never fund a probe address**.
@@ -224,8 +228,7 @@ It is not an official hackathon template or an official Phoenix client, and no
 endorsement, entry eligibility or prize qualification is implied. Consult the
 event's current rules before submitting a project.
 
-The [video walkthrough outline](docs/video-walkthrough.md) offers a short teaching
-path through the app and code. A published video link will be added when available.
+A YouTube walkthrough will be linked here when available.
 
 ## License and credits
 

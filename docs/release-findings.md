@@ -39,6 +39,19 @@ Privy's WalletConnect dependency. As checked on this date, the current Privy
 release is 3.52.2; even Reown's latest wallet package still declares Zod 3.22.4.
 A blanket override to Zod 4 would cross an incompatible major-version boundary.
 
+A repeat scan later on 3 December confirmed the same 10 high entries. GitHub's
+latest completed `main` run passed `quality` and failed only `dependency-audit`
+at `npm run audit:release`. The audit checks installed dependency versions, not
+whether the bundler includes a particular package. It runs on every commit, so
+the same advisory produces repeated red results. Older failed runs remain part
+of the historical record after subsequent fixes.
+
+The recommended approach is to keep the finding visible and wait for a compatible
+upstream patch. The registry still reports Privy 3.52.2 as current, and Reown's
+current wallet package still declares Zod 3.22.4. npm's proposed major Privy
+downgrade is not a reviewed fix. No audit suppression or dependency override was
+added in the documentation cleanup.
+
 WalletConnect is disabled in this app. Emitted-module inspection of both the
 public-only and placeholder-provider production builds found **no affected Zod 3
 modules**. The provider build includes patched Zod 4.6.7; some Reown utilities
